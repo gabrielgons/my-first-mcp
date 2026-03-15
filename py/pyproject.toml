@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "my-first-mcp"
+version = "1.0.1"
+description = "Servidor MCP educacional com tools de data/hora"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0.0", "tzdata>=2024.1"]
+
+[project.scripts]
+my-first-mcp = "my_first_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["my_first_mcp"]
